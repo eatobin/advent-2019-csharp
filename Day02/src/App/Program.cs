@@ -156,7 +156,7 @@ public static class Opcode
             }
         }
 
-        return -1;
+        throw new Exception("No candidate match");
     }
 }
 
